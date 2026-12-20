@@ -12,4 +12,4 @@ Run with Python 3:
 python3 main.py
 ```
 
-The program writes the subject line to `/output/entry.txt`. Set `OUTPUT_DIR` to write it elsewhere.
+The program writes the subject line to `/output/entry.txt`. Set a non-empty `OUTPUT_DIR` to write it elsewhere; an unset or empty value uses `/output`.
