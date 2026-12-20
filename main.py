@@ -4,7 +4,7 @@ import os
 from pathlib import Path
 
 
-LINE = 'Laptop restarts every time I click "Update now"; I keep clicking because it says now.'
+LINE = 'App keeps deleting my draft; I keep clicking "Discard" to save it.'
 
 
 def main() -> None:
