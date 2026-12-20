@@ -4,7 +4,7 @@ import os
 from pathlib import Path
 
 
-LINE = 'Laptop keeps restarting during my presentation; I clicked "Update now" at the podium.'
+LINE = 'Laptop restarts every time I click "Update now"; I keep clicking because it says now.'
 
 
 def main() -> None:
